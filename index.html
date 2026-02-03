@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be My Valentine?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div id="question-section">
+            <h1 class="headline">Will you be my Valentine, <span id="valentine-name">Sarah</span>?</h1>
+            
+            <div class="image-container">
+                <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=400&h=400&fit=crop" alt="Cute Valentine" onerror="this.src='https://placehold.co/400x400/ffecf0/ff5e6c?text=Cute+Girl&font=pacific'">
+            </div>
+
+            <div class="buttons">
+                <button id="yes-btn" class="btn yes-btn">Yes 💖</button>
+                <button id="no-btn" class="btn no-btn">No 🙅‍♂️</button>
+            </div>
+        </div>
+
+        <div id="celebration-section" class="hidden">
+            <h1 class="headline">I knew you'd say yes! 💕</h1>
+            <p class="sub-headline">Best Valentine's Day Ever!</p>
+            <div class="image-container">
+                <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3R6eWJueXJ6eXJ6eXJ6eXJ6eXJ6eXJ6eXJ6eXJ6eXJ6eSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/26BRv0ThflsHCqDrG/giphy.gif" alt="Happy Celebration" class="celebration-gif">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
